@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, request
 from flask_cors import CORS
 from flask_restx import Api, Resource, fields
 import joblib
@@ -127,6 +127,9 @@ class Predict(Resource):
 class SaveUserData(Resource):
     def post(self):
         try:
+            pass  # TODO: 구현
+        except Exception as e:
+            return {"error": str(e)}, 500
 
 
 # --- Flask 실행 ---
